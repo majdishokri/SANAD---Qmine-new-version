@@ -1,0 +1,31 @@
+{
+  "notebooks": {
+    "notebooks/SANAD_Qmine_V5_Colab_Pro_Plus.ipynb": "33303e06ca21644240b49835a25e17eedefd65160e3bdf60c5ba49e542778006",
+    "notebooks/SANAD_Qmine_V5_MTEB_Audited_Submission_Colab.ipynb": "4931582c4f33870915d1a569b6e61c88d4e06f5c8ff468d49d2db7d460c7e18e"
+  },
+  "embedded_training_scripts": {
+    "backup.py": "73e1ac10789005cc78a332b52dc04cd232331755f9c74447a3a305f43c3b9290",
+    "prepare.py": "d89f37dd97d5818459758938ef8066f53444edb03446ff71b14e58c124e299e5",
+    "core.py": "9ec7677e684726ddefdfeb13f161650c7267e83b46021c1df360490df414a91e",
+    "qa_core.py": "83ae254dfbbc976fdb36c12dd1cb5246fab896419e632888d01445e5c3bbde4e",
+    "train.py": "e0a96a8890c3838b7ee587be15d91eaae5d962081c5c14b69b359a67a0c729e7",
+    "evaluate_dev.py": "bb37920aafeb9b888f3a9ee0f9a5b9e9069941670fc35af69f4c76d8902f4753",
+    "calibration_v5.py": "ddba3874e893b54a9ab04811e8ce10405ba59ccb087634c0ebd0f535eb3624ac",
+    "validate_v5.py": "c4b03215aa3b57df31764f7644dd63828f9af38dfc002fb1808d27d87e807b43",
+    "test_calibration_v5.py": "01d6c9e976da2c259dd98282e5673221acfed25bdf91fa0ea20e58e048fc62ad"
+  },
+  "note": "SHA-256 of the original output-free notebooks and embedded training scripts. Both notebooks and all nine extracted scripts are staged with exact Git blob identities; do not substitute newer versions for training provenance.",
+  "git_blobs": {
+    "notebooks/SANAD_Qmine_V5_Colab_Pro_Plus.ipynb": "10b8c592202edb6b1c910b0b43b851b2e7f19283",
+    "notebooks/SANAD_Qmine_V5_MTEB_Audited_Submission_Colab.ipynb": "3633ddc8605f6277b5805c3ef6b46d1bc44b8678",
+    "training/backup.py": "8ba6ef5bee2d0802a307f15add776f25d55129f4",
+    "training/prepare.py": "ac22ba2f6a13acc5ebe73ec703209c3de8a28507",
+    "training/core.py": "2f3b780067d74df29bb513439ebab5c3154238f9",
+    "training/qa_core.py": "7daf8611c1a6a2a9f76d3499fbfa8081d99fea4f",
+    "training/train.py": "e72cae848b9a1ab2641be985539881446de93fe1",
+    "training/evaluate_dev.py": "6cbfabea162fd309875235501ae0ec4d895fcd37",
+    "training/calibration_v5.py": "f687a661cb27f3fa0829354c2f606c364483ff18",
+    "training/validate_v5.py": "b0a6196ae40d66f1decb16938374474d170abd1e",
+    "training/test_calibration_v5.py": "6baf772f51c17932a0c0aa687c8f38121aa85f2b"
+  }
+}

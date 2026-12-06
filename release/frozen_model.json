@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "release": "SANAD-Qmine V5",
+  "status": "pre-release; reported Drive export verified in Colab, public revision pending",
+  "proposed_hf_model_id": "MajdiA/SANAD-Qmine-V5",
+  "public_revision": null,
+  "base_model": "MajdiA/SANAD-Qmine",
+  "base_revision": "eb9c705837149b65dc4793b8a80e356333996520",
+  "selected_step": 1350,
+  "selected_variant": "1350",
+  "calibration_applied": false,
+  "candidate_total_bytes": 1341560075,
+  "review_zip_sha256": "4f0544c6146108a93dae369d265d978a7ce4af31ae9bbc2ae093b7137a719519",
+  "candidate_files": {
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "tokenizer.json": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "README.md": "90cfd43b43b51533b722bbb552c5140232e0ae4d3f7275f1b17082d8455fa102",
+    "tokenizer_config.json": "479a5afc56069a77cc24c74a1943501275664e8d493e215f5716a81ebc0e86db",
+    "config_sentence_transformers.json": "601401725a5cb51dcc088391bc47bd4feaed10517cc3093bb8fa5a7eb6e348f3",
+    "sentence_bert_config.json": "65c2293c310f5476a8d1cbada277722c3e7ae5b5ddbaa2d2fe5d075f410d6d02",
+    "model.safetensors": "c06303945abb65020d9aa3f9c954a79d7aff02da8e62b0e38c0a087bee2f708f",
+    "config.json": "92748bf7a2863cd3496521a264daf96ccfbfe22b2dba1ee91267ee302b064770",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "1_Pooling/config.json": "31345c23e6f8196484977bf94e465bfe9859101fc4a89d53befad73f776014a9"
+  },
+  "source": "User-supplied completed training/export log; bytes not accessible to GitHub preparation. Verify before publication."
+}
