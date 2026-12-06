@@ -5,7 +5,7 @@ Status: preparation only. Follow the current [adding a model](https://docs.mteb.
 - [x] Frozen step-1350 candidate identified from completed training log.
 - [x] Reported model inventory recorded and local byte-verifier prepared.
 - [x] Known direct and inherited training sources documented.
-- [ ] Upload the original training and audited evaluation source; verify source hashes.
+- [x] Original output-free training and audited evaluation notebooks and nine extracted scripts staged; Git blob identities checked against original files.
 - [ ] Review license and redistribution rights for the model, upstream model and data-derived material; establish code license separately.
 - [ ] Finalize actual dataset revisions, training counts, teacher revision and all inherited/alias exposure mappings.
 - [ ] Publish only the chosen V5 model on Hugging Face; record its immutable 40-character revision and verify files against the freeze. If the public README is legitimately updated, document this separately; all model-critical files must match.

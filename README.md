@@ -19,8 +19,10 @@ SANAD-Qmine V5 is an English text embedding candidate adapted from [MajdiA/SANAD
 | [Training and data lineage](docs/training_data.md) | Configuration, dataset disclosure and known exposure |
 | [Internal validation](docs/internal_validation.md) | Reported proxy scores, rejected experiments and limitations |
 | [MTEB submission checklist](docs/mteb_submission.md) | Outstanding release and registration gates |
-| [Notebook staging](notebooks/README.md) | Original training and audited evaluation notebooks |
+| [Notebook staging](notebooks/README.md) | Original training and audited evaluation notebooks (exact source included) |
 | [Export verifier](scripts/verify_export.py) | Independent byte-level integrity check |
+
+The nine exact embedded Python scripts are also in [training/](training/README.md). Verify the source with `python scripts/extract_training_sources.py notebooks/SANAD_Qmine_V5_Colab_Pro_Plus.ipynb /tmp/qmine-source`. Run `python -m unittest discover -s tests` to test the integrity checker.
 
 Run `python scripts/verify_export.py /path/to/export/model` before evaluation. Use the full model pipeline, a single fixed query prefix, no document prefix, cosine similarity, and FP32 with maximum sequence length 512. The audited evaluation notebook pins MTEB 2.27.37, SentenceTransformers 5.2.0 and Transformers 4.57.3.
 
