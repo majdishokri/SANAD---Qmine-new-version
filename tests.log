@@ -1,0 +1,9 @@
+Freeze verification: python -m unittest -v test_sanad_hok
+PASS test_fixed_point_oracle
+PASS test_hulls
+PASS test_memory_and_scope
+PASS test_ndcg
+PASS test_preference_fit
+Ran 5 tests in 0.084s
+OK
+Synthetic tests only; no GPU or benchmark run.

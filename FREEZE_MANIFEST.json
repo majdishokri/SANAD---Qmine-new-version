@@ -1,0 +1,43 @@
+{
+  "version": "SANAD-HOK V14.0",
+  "status": "frozen research snapshot; real-model evaluation pending",
+  "freeze_date": "2026-12-07",
+  "backbone": {
+    "id": "MajdiA/SANAD-Qmine",
+    "revision": "eb9c705837149b65dc4793b8a80e356333996520",
+    "embedding_dimension": 1024,
+    "max_tokens": 512,
+    "adapter": "V102_original_adapter.zip",
+    "adapter_sha256": "7e8df8f4ccd439f9c50946aa31a87fb9f913748ae63bbd51083eeee885003524",
+    "trainable_parameters": 0
+  },
+  "r1": {
+    "accepted": false,
+    "reason": "No selection checkpoint passed",
+    "steps": 902,
+    "planned_steps": 902,
+    "final_selection_macro": 0.7598975164310562,
+    "independent_audit": "not run",
+    "target_benchmarks_evaluated": false,
+    "private_archive": "SANAD_HOK_R1_Data.zip",
+    "archive_bytes": 58989217,
+    "archive_sha256": "6268aa0127fb88138a8a5dab463b120333ebf4a617a6c08eba80d39382c378c2",
+    "partition_sha256": "b68dedfb6a7bd58c5ee947d1497d0739256a00197b2f5ec611be0a74ade1b0b5"
+  },
+  "artifacts": {
+    "SANAD_HOK_V14_Complete.zip": "40d424b3141e8a517222055766268fc14b458643ca0de5bbe04ecf502d739a7c",
+    "SANAD_HOK_V14_Full.ipynb": "4ffdcdbb59df229e09b3c9451aaf625bb01288b59f0a89b3570821dc6b852d45",
+    "sanad_hok.py": "b909d899cac698b4a9d310f1b1fe289089b7470aed6fa5720da7385aa3c31326",
+    "runtime.py": "f350e74d559dea9ae5289d5b97e83d25cb1c530781a6c7a4d3ca32ab1fea1833",
+    "test_sanad_hok.py": "a031ef5cec9daf9eb7f7479adad03c030c43fe9a106bbfce9cbda09c614d3a61"
+  },
+  "verification": {
+    "synthetic_tests": "5/5 passed locally",
+    "r1_partition_integrity": "verified",
+    "r1_source_hashes": "verified",
+    "v14_external_gate": "pending",
+    "v14_mteb": "not run",
+    "target_ndcg_at_10": 0.85
+  },
+  "previous_main": "9ec9b75fe5566737abc4a4d06efe342eb74eb427"
+}

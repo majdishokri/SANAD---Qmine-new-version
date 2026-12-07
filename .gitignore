@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pt
+*.safetensors
+*.npz
+*.sqlite*
+private_*
+V102_original_adapter.zip
+SANAD_HOK_R1_Data.zip
+sanad_v102_full_r1/
